@@ -44,7 +44,7 @@ A simple and responsive YouTube Clone built using HTML and CSS. This project rec
 
 Karthika R
 
-GitHub: 
+GitHub: https://github.com/Karthika-777
 
 
 ⭐ This project was created as part of my full stack development learning journey.
