@@ -25,7 +25,8 @@ A simple and responsive YouTube Clone built using HTML and CSS. This project rec
 1. Clone this repository:
 
    ```bash
-   git clone 
+   git clone https://github.com/Karthika-777/YouTube-Clone.git
+   
    ```
 
 2. Open the project folder `yt-design`
